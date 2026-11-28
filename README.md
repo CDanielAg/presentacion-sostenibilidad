@@ -2,6 +2,8 @@
 
 Presentación interactiva para explicar el trabajo aplicativo de Estadística y Probabilidades de Ingeniería de Software de la Universidad La Salle. Los 385 registros son **simulados** y los resultados no representan a estudiantes reales.
 
+El recorrido explica variables, muestra, descriptivos, normalidad, alfa de Cronbach, correlación de Spearman, chi-cuadrado y regresión lineal. Cada sección usa los valores del trabajo como ejemplo de interpretación estadística.
+
 ## Empezar
 
 Requiere Node.js 18 o superior.
