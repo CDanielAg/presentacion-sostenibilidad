@@ -37,3 +37,14 @@
 .scene-specific .scene-art{background-size:contain!important;background-position:center!important;width:180px!important;height:120px!important}@media(min-width:901px){.slide-content:is([data-slide="2"],[data-slide="6"],[data-slide="7"],[data-slide="9"]) .scene-specific .scene-art{width:210px!important;height:140px!important}.slide-content[data-slide="10"] .regression-story .scene-specific .scene-art{width:150px!important;height:100px!important}.slide-content[data-slide="8"] .relation-copy .scene-specific .scene-art{width:135px!important;height:90px!important}}@media(max-width:650px){.scene-specific .scene-art{width:120px!important;height:80px!important}}
 /* Bajar ligeramente las ilustraciones sin afectar la lectura. */
 @media(min-width:901px){.slide-content:is([data-slide="2"],[data-slide="7"],[data-slide="9"])>.scene-inline,.slide-content:is([data-slide="2"],[data-slide="7"],[data-slide="9"])>div>.scene-inline{top:22px}.slide-content[data-slide="8"] .relation-copy .scene-inline{margin-top:25px}}
+/* Aprovechar el espacio disponible con las ilustraciones. */
+@media(min-width:901px){
+ .slide-content:is([data-slide="1"],[data-slide="3"]) .note .scene-inline{width:100%;justify-content:center;margin:0 0 8px}
+ .slide-content:is([data-slide="1"],[data-slide="3"]) .note .scene-inline .scene-art{width:270px;height:180px}
+ .slide-content:is([data-slide="2"],[data-slide="4"],[data-slide="6"],[data-slide="7"],[data-slide="9"])>div>.scene-inline{top:20px;right:0}
+ .slide-content:is([data-slide="2"],[data-slide="4"],[data-slide="6"],[data-slide="7"],[data-slide="9"])>div>.scene-inline .scene-art{width:310px!important;height:207px!important}
+ .slide-content[data-slide="10"] .regression-story{top:12px;right:0;width:325px;max-width:36%;flex-direction:column;gap:0;text-align:center;padding:8px 14px 12px}
+ .slide-content[data-slide="10"] .regression-story .scene-specific .scene-art{width:225px!important;height:150px!important}
+}
+@media(min-width:901px){.slide-content:is([data-slide="2"],[data-slide="4"],[data-slide="6"],[data-slide="7"],[data-slide="9"]) .lead{max-width:calc(100% - 330px)}}
+@media(min-width:901px) and (max-width:1200px){.slide-content:is([data-slide="2"],[data-slide="4"],[data-slide="6"],[data-slide="7"],[data-slide="9"])>div>.scene-inline{top:0}.slide-content:is([data-slide="2"],[data-slide="4"],[data-slide="6"],[data-slide="7"],[data-slide="9"])>div>.scene-inline .scene-art{width:250px!important;height:167px!important}.slide-content:is([data-slide="2"],[data-slide="4"],[data-slide="6"],[data-slide="7"],[data-slide="9"]) h2,.slide-content:is([data-slide="2"],[data-slide="4"],[data-slide="6"],[data-slide="7"],[data-slide="9"]) .lead{max-width:calc(100% - 260px)}}
