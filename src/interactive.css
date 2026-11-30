@@ -106,3 +106,6 @@
 .presenter-scene .scene-art[data-pose]{width:160px!important;height:160px!important}
 @media(min-width:901px){.sample-lesson-grid>div:first-child{position:relative}.sample-lesson-grid>div:first-child>.presenter-scene{position:absolute;top:8px;right:8px;clear:none}.sample-lesson-grid>div:first-child>.presenter-scene .scene-art[data-pose]{width:125px!important;height:125px!important}.sample-lesson-grid .sample-why{padding-right:105px}}
 @media(max-width:900px){.sample-lesson-grid>div:first-child>.presenter-scene{float:right;clear:none;margin:0 0 5px 8px}.sample-lesson-grid>div:first-child>.presenter-scene .scene-art[data-pose]{width:90px!important;height:90px!important}}
+/* La explicación y la ilustración comparten espacio para evitar saltos al desplegarla. */
+.relation-detail{display:grid;margin-top:8px}.relation-detail>.relation-feedback,.relation-detail>.scene-inline{grid-area:1/1;margin:0}.relation-detail>.relation-feedback{visibility:hidden;align-self:center}.relation-detail.is-open>.relation-feedback{visibility:visible}.relation-detail.is-open>.scene-inline{visibility:hidden}
+@media(min-width:901px){.slide-content[data-slide="8"] .relation-copy .relation-detail>.scene-inline{margin:0}}
